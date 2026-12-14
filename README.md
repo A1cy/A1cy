@@ -30,6 +30,9 @@
 **Savvy / A1xOS** · [case study](https://a1xai.vercel.app/en/projects/savvy-os)<br>
 My own AI operating system. A desktop operator with a live HUD that reads mail, calendar, deploys and services, says what needs me, and does the work I approve by voice or text. Underneath it, a Claude Code workspace of 150+ skills, hooks and scheduled agents that grade their own work and propose their own upgrades.
 
+<img src="images/savvy-demo.gif" alt="Savvy HUD demo: a plan is approved, the next item moves up, then savvy answers what needs me today" width="100%"><br>
+<sub>Demo on sample data.</sub>
+
 </td>
 </tr>
 </table>
