@@ -27,6 +27,16 @@
 <tr>
 <td valign="top">
 
+**lcc-mcp** · [repo](https://github.com/A1cy/lcc-mcp) · [npm](https://www.npmjs.com/package/lcc-mcp) · [case study](https://a1xai.vercel.app/en/projects/lcc-mcp)<br>
+Local Cloud Claude. Lets Claude Duet work on your own computer through a tunnel you own, with no relay in the middle. One command sets it up on Linux, WSL, macOS or Windows, and it is read only by default.
+
+<code>npm install -g lcc-mcp</code>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
 **Savvy / A1xOS** · [case study](https://a1xai.vercel.app/en/projects/savvy-os)<br>
 My own AI operating system. A desktop operator with a live HUD that reads mail, calendar, deploys and services, says what needs me, and does the work I approve by voice or text. Underneath it, a Claude Code workspace of 150+ skills, hooks and scheduled agents that grade their own work and propose their own upgrades.
 
