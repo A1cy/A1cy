@@ -56,16 +56,10 @@ The starter I ship weekly SaaS builds from: Next.js 15, Tailwind, Prisma and aut
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td colspan="2" valign="top">
 
 **[couple-smart-game](https://github.com/A1cy/couple-smart-game)** · [live](https://couple-smart-game.vercel.app)<br>
 A game for couples to play together, built with Next.js.
-
-</td>
-<td valign="top">
-
-**[A1-JobHunter](https://github.com/A1cy/A1-JobHunter)**<br>
-Scheduled search automation on GitHub Actions: pulls postings from feeds and search, scores them against a profile, and sends one daily digest to Telegram. Zero running cost.
 
 </td>
 </tr>
