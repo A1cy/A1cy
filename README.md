@@ -11,9 +11,131 @@
 <table>
 <tr>
 <td valign="top"><img src="./portrait.svg" width="420" alt="Abdulhadi Alturafi, ASCII portrait" /></td>
-<td valign="top"><img src="./info-card.svg" width="420" alt="Abdulhadi Alturafi, Digital Transformation Manager at MHG Trading CJSC" /></td>
+<td valign="top"><img src="./info-card.svg" width="420" alt="Abdulhadi Alturafi, digital transformation and applied AI, Riyadh" /></td>
 </tr>
 </table>
+
+<p><b>Abdulhadi Alturafi (A1)</b><br>I build AI tools and enterprise systems. Riyadh.</p>
+
+<br>
+
+<h3><code>a1@github:~$ ls ~/products</code></h3>
+
+</div>
+
+<table>
+<tr>
+<td valign="top">
+
+**Savvy / A1xOS** · [case study](https://a1xai.vercel.app/en/projects/savvy-os)<br>
+My own AI operating system. A desktop operator with a live HUD that reads mail, calendar, deploys and services, says what needs me, and does the work I approve by voice or text. Underneath it, a Claude Code workspace of 150+ skills, hooks and scheduled agents that grade their own work and propose their own upgrades.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<h3><code>a1@github:~$ ls ~/open-source</code></h3>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[hakeng-approval-system](https://github.com/A1cy/hakeng-approval-system)** · [live](https://hakeng-approval-system.vercel.app)<br>
+Document requests with a strict sequential approver chain, PDF attachments and an aging report. TypeScript on Neon Postgres, demo data seeded.
+
+</td>
+<td width="50%" valign="top">
+
+**[saas-weekly-template](https://github.com/A1cy/saas-weekly-template)**<br>
+The starter I ship weekly SaaS builds from: Next.js 15, Tailwind, Prisma and auth, wired and ready.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[couple-smart-game](https://github.com/A1cy/couple-smart-game)** · [live](https://couple-smart-game.vercel.app)<br>
+A game for couples to play together, built with Next.js.
+
+</td>
+<td valign="top">
+
+**[A1-JobHunter](https://github.com/A1cy/A1-JobHunter)**<br>
+Scheduled search automation on GitHub Actions: pulls postings from feeds and search, scores them against a profile, and sends one daily digest to Telegram. Zero running cost.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<h3><code>a1@github:~$ ls ~/work</code></h3>
+
+</div>
+
+<table>
+<tr>
+<td valign="top">
+
+**Enterprise CRM** · [case study](https://a1xai.vercel.app/en/projects/enterprise-crm)<br>
+Dynamics 365 and Dataverse behind a Next.js portal with Entra ID single sign-on. 60+ branches in seven countries work 15,000+ cases in it.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**HireIQ, hiring platform** · [case study](https://a1xai.vercel.app/en/projects/hiring-platform)<br>
+Careers site, apply wizard, AI scoring of every CV and interview scheduling. Recruiters open applications already scored.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Investor relations assistant** · [case study](https://a1xai.vercel.app/en/projects/investor-relations)<br>
+A bilingual investor site with an assistant that answers by text and Saudi-dialect voice, from approved facts only.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>a1@github:~$ cat experience.md</b></summary>
+
+<br>
+
+**Digital Transformation Manager, Saudi trading group** (2024 to present, Riyadh)
+
+- Lead the group's digital transformation: enterprise CRM, AI platform, ERP automation
+- Architected and run the internal AI platform on AWS Bedrock for 200+ users: 40% faster p95, 99.9% SLA
+- Rolled out a single CRM portal with Entra ID SSO to every branch
+- Took ERP integration failures to near zero across Dynamics 365 and n8n: order-to-invoice 25% faster, 150+ engineering hours a month back
+- Built the release pipeline for a 6-engineer team: 8 major releases in 7 months, rollbacks down 60%
+
+**Full-Stack Developer, same group** (2022 to 2024)
+
+- Owned reliability of customer-facing Next.js and Laravel portals at 99.9% uptime
+- Ran $1M+/yr of payment processing on Stripe and PayPal with idempotent webhooks and reconciliation
+
+**Web Developer, same group** (2021 to 2022)
+
+- E-commerce platforms and CMS builds on PHP, Laravel and WordPress
+
+**Education and certifications**
+
+- BASc Business & IT, IU International University of Applied Sciences
+- CS50 AI, HarvardX (2023)
+- Project Management, Google (2024)
+- Introduction to Microsoft Dynamics 365, Microsoft via Coursera (2025) · [verify](https://coursera.org/verify/SLYTIOO5TJJE)
+
+</details>
+
+<div align="center">
 
 <br>
 
@@ -31,85 +153,21 @@
 <br>
 <br>
 
-<h3><code>a1@github:~$ ls ~/building</code></h3>
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**Enterprise CRM on Dynamics 365**<br>
-One portal for 40+ branches across Saudi Arabia, China and Spain. Next.js front end on Dataverse, Microsoft Entra ID single sign-on, case management, a sales hub and live notifications. Replaced per-branch logins and took access outages to zero.
-
-</td>
-<td width="50%" valign="top">
-
-**HireIQ, AI recruiting**<br>
-Hiring built into the CRM: job publishing, CV intake and AI scoring of every candidate, with a background sweep that retries anything the model missed so no applicant is scored by a fallback.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**Internal AI platform on AWS Bedrock**<br>
-Serves 200+ engineers and business users. Multi-layer model fallback, prompt caching and circuit breakers: 40% faster p95, 99.9% SLA, tracked on SLO dashboards.
-
-</td>
-<td valign="top">
-
-**Saudi-dialect voice agents**<br>
-Phone-grade voice AI on ElevenLabs that speaks Saudi Arabic from the first word, tested by scripted end-to-end calls before every release.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**Savvy / A1xOS**<br>
-My own AI operating system: a voice assistant with a live HUD, and a Claude Code workspace of 150+ skills that reviews its own sessions and proposes its own upgrades.
-
-</td>
-<td valign="top">
-
-**ERP automation**<br>
-Dynamics 365 and n8n pipelines with idempotent integrations and automated reconciliation: order-to-invoice 25% faster, 150+ engineering hours a month back.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<br>
-
 <h3><code>a1@github:~$ ./stack.sh</code></h3>
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=00D9FF)
 ![Next.js](https://img.shields.io/badge/-Next.js-0D1117?style=for-the-badge&logo=next.js&logoColor=FFFFFF)
-![React](https://img.shields.io/badge/-React-0D1117?style=for-the-badge&logo=react&logoColor=00D9FF)
 ![Python](https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&logoColor=9D4EDD)
-![Supabase](https://img.shields.io/badge/-Supabase-0D1117?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Tailwind](https://img.shields.io/badge/-Tailwind-0D1117?style=for-the-badge&logo=tailwind-css&logoColor=00D9FF)
+![Vercel](https://img.shields.io/badge/-Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
 
 ![Dynamics 365](https://img.shields.io/badge/-Dynamics%20365-0D1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D)
-![Entra ID](https://img.shields.io/badge/-Entra%20ID-0D1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D)
+![Azure](https://img.shields.io/badge/-Azure%20%2F%20Entra%20ID-0D1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D)
 ![AWS](https://img.shields.io/badge/-AWS%20Bedrock-0D1117?style=for-the-badge)
-![Azure](https://img.shields.io/badge/-Azure-0D1117?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2YzNTMyNSIgZD0iTTEgMWgxMHYxMEgxeiIvPjxwYXRoIGZpbGw9IiM4MWJjMDYiIGQ9Ik0xMiAxaDEwdjEwSDEyeiIvPjxwYXRoIGZpbGw9IiMwNWE2ZjAiIGQ9Ik0xIDEyaDEwdjEwSDF6Ii8%2BPHBhdGggZmlsbD0iI2ZmYmEwOCIgZD0iTTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D)
-![Vercel](https://img.shields.io/badge/-Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF)
-![n8n](https://img.shields.io/badge/-n8n-0D1117?style=for-the-badge&logo=n8n&logoColor=FF006E)
-
 ![Claude](https://img.shields.io/badge/-Claude%20Code-0D1117?style=for-the-badge&logo=anthropic&logoColor=FF006E)
-![ElevenLabs](https://img.shields.io/badge/-ElevenLabs-0D1117?style=for-the-badge&logo=elevenlabs&logoColor=FFFFFF)
-![Gemini](https://img.shields.io/badge/-Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=00D9FF)
-![Docker](https://img.shields.io/badge/-Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00D9FF)
 
 <br>
 
 <h3><code>a1@github:~$ ./links.sh</code></h3>
-
-<p><b>Digital Transformation Manager · AI Engineer · Riyadh</b></p>
 
 [![Site](https://img.shields.io/badge/Site-a1xai.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://a1xai.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-a1hub-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/a1hub/)
@@ -120,34 +178,3 @@ Dynamics 365 and n8n pipelines with idempotent integrations and automated reconc
 <br>
 
 </div>
-
-<details>
-<summary><b>a1@github:~$ cat experience.md</b></summary>
-
-<br>
-
-**Digital Transformation Manager, MHG Trading CJSC** (2024 to present, Riyadh)
-
-- Lead the company's digital transformation: enterprise CRM, AI platform, ERP automation
-- Architected and run the internal AI platform on AWS Bedrock for 200+ users: 40% faster p95, 99.9% SLA
-- Rolled out a single CRM portal with Entra ID SSO to 40+ branches in Saudi Arabia, China and Spain
-- Took ERP integration failures to near zero across Dynamics 365 and n8n, adopted by 3 business units
-- Built the release pipeline for a 6-engineer team: 8 major releases in 7 months, rollbacks down 60%
-
-**Full-Stack Developer, MHG Trading CJSC** (2022 to 2024)
-
-- Owned reliability of customer-facing Next.js and Laravel portals for 40+ branches at 99.9% uptime
-- Ran $1M+/yr of payment processing on Stripe and PayPal with idempotent webhooks and reconciliation
-
-**Web Developer, MHG Trading CJSC** (2021 to 2022)
-
-- E-commerce platforms and CMS builds on PHP, Laravel and WordPress
-
-**Education and certifications**
-
-- BASc Business & IT, IU International University of Applied Sciences
-- CS50 AI, HarvardX (2023)
-- Project Management, Google (2024)
-- Introduction to Microsoft Dynamics 365, Microsoft via Coursera (2025) · [verify](https://coursera.org/verify/SLYTIOO5TJJE)
-
-</details>
