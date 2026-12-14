@@ -109,28 +109,36 @@ A bilingual investor site with an assistant that answers by text and Saudi-diale
 
 <br>
 
-**Digital Transformation Manager, Saudi trading group** (2024 to present, Riyadh)
+**Forward Deployed Engineer, Saudi trading group** (Jan 2026 to present, Riyadh)
 
-- Lead the group's digital transformation: enterprise CRM, AI platform, ERP automation
-- Architected and run the internal AI platform on AWS Bedrock for 200+ users: 40% faster p95, 99.9% SLA
-- Rolled out a single CRM portal with Entra ID SSO to every branch
+- Sit with the teams doing the work, find what slows them down, then build and ship the fix
+- Enterprise CRM on Dynamics 365 used in 60+ branches across seven countries, 15,000+ cases
+
+**Digital Transformation Manager, same group** (Dec 2024 to Jul 2026, Riyadh)
+
+- Led the group's digital transformation: enterprise CRM, AI platform, ERP automation
+- Architected and ran the internal AI platform on AWS Bedrock for 200+ staff: 40% faster p95, 99.9% SLA
 - Took ERP integration failures to near zero across Dynamics 365 and n8n: order-to-invoice 25% faster, 150+ engineering hours a month back
 - Built the release pipeline for a 6-engineer team: 8 major releases in 7 months, rollbacks down 60%
 
-**Full-Stack Developer, same group** (2022 to 2024)
+**Digital Transformation Consultant, SAS Foundation** (May 2024 to present, part-time, remote)
 
-- Owned reliability of customer-facing Next.js and Laravel portals at 99.9% uptime
-- Ran $1M+/yr of payment processing on Stripe and PayPal with idempotent webhooks and reconciliation
+**Full-Stack Developer, same group** (Jan 2022 to Dec 2024)
 
-**Web Developer, same group** (2021 to 2022)
+- Customer portals and payments: Next.js and Laravel at 99.9% uptime, $1M+/yr on Stripe and PayPal with idempotent webhooks and reconciliation
 
-- E-commerce platforms and CMS builds on PHP, Laravel and WordPress
+**Web Developer, same group** (Jun 2021 to Jan 2022)
+
+- Corporate websites in four languages
+
+**Graphic Designer, then Front-End Developer, same group** (Nov 2020 to Jun 2021)
 
 **Education and certifications**
 
-- BASc Business & IT, IU International University of Applied Sciences
+- MBA, Digital Transformation, International Business Academy of Switzerland (ACBSP accredited), in progress, expected 2027
+- Bachelor of Business Administration, International Business Academy of Switzerland
+- Google Project Management Certificate (2024)
 - CS50 AI, HarvardX (2023)
-- Project Management, Google (2024)
 - Introduction to Microsoft Dynamics 365, Microsoft via Coursera (2025) · [verify](https://coursera.org/verify/SLYTIOO5TJJE)
 
 </details>

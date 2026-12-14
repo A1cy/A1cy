@@ -25,9 +25,9 @@ STATIC = bool(os.environ.get("STATIC"))
 ROWS = [
     ("", "Abdulhadi Alturafi", TEXT),
     (None, "", None),
-    ("Role", "Digital Transformation Manager", CYAN),
+    ("Role", "Forward Deployed Engineer", CYAN),
     ("Company", "Saudi trading group, Riyadh", INK),
-    ("Path", "Web Dev > Full-Stack > DX Manager", INK),
+    ("Path", "Web > Full-Stack > DX Manager > FDE", INK),
     (None, "", None),
     ("Leading", "Enterprise CRM, 60+ branches, 7 countries", INK),
     ("Building", "AI agents, voice AI, AI recruiting", INK),
