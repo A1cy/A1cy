@@ -1,22 +1,22 @@
 {
   "username": "A1cy",
-  "generated_at": "2026-12-19T12:06:58Z",
+  "generated_at": "2026-12-20T12:16:15Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 22439,
-  "active_days": 328,
-  "avg_per_active_day": 68.4,
+  "total_contributions": 22401,
+  "active_days": 325,
+  "avg_per_active_day": 68.9,
   "current_streak": {
-    "length": 84,
+    "length": 85,
     "start": "2026-09-27",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "longest_streak": {
-    "length": 84,
+    "length": 85,
     "start": "2026-09-27",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "best_day": {
     "date": "2026-08-18",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 178
+      "total": 110
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 843
+      "total": 873
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 20,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 22,
-      "level": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 12,
@@ -1929,7 +1894,12 @@
     },
     {
       "date": "2026-12-19",
-      "count": 20,
+      "count": 44,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
+      "count": 6,
       "level": 1
     }
   ]
